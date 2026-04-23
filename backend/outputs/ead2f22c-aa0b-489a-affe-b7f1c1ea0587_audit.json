@@ -1,0 +1,94 @@
+[
+  {
+    "column": "Gender",
+    "action": "filled nulls with mode (Male)"
+  },
+  {
+    "column": "Gender",
+    "action": "one-hot encoded into 2 columns"
+  },
+  {
+    "column": "Married",
+    "action": "filled nulls with mode (Yes)"
+  },
+  {
+    "column": "Married",
+    "action": "one-hot encoded into 2 columns"
+  },
+  {
+    "column": "Dependents",
+    "action": "filled nulls with mode (0)"
+  },
+  {
+    "column": "Dependents",
+    "action": "one-hot encoded into 4 columns"
+  },
+  {
+    "column": "Education",
+    "action": "one-hot encoded into 2 columns"
+  },
+  {
+    "column": "Self_Employed",
+    "action": "filled nulls with mode (No)"
+  },
+  {
+    "column": "Self_Employed",
+    "action": "one-hot encoded into 2 columns"
+  },
+  {
+    "column": "ApplicantIncome",
+    "action": "outliers capped via IQR [-1498.75, 10171.25]"
+  },
+  {
+    "column": "ApplicantIncome",
+    "action": "standard scaled (mean=0, std=1)"
+  },
+  {
+    "column": "CoapplicantIncome",
+    "action": "outliers capped via IQR [-3445.88, 5743.12]"
+  },
+  {
+    "column": "CoapplicantIncome",
+    "action": "standard scaled (mean=0, std=1)"
+  },
+  {
+    "column": "LoanAmount",
+    "action": "filled nulls with median (128.0)"
+  },
+  {
+    "column": "LoanAmount",
+    "action": "outliers capped via IQR [-2.0, 270.0]"
+  },
+  {
+    "column": "LoanAmount",
+    "action": "min-max scaled to [0, 1]"
+  },
+  {
+    "column": "Loan_Amount_Term",
+    "action": "filled nulls with median (360.0)"
+  },
+  {
+    "column": "Loan_Amount_Term",
+    "action": "outliers capped via IQR [360.0, 360.0]"
+  },
+  {
+    "column": "Loan_Amount_Term",
+    "action": "min-max scaled to [0, 1]"
+  },
+  {
+    "column": "Credit_History",
+    "action": "filled nulls with mean (0.84)"
+  },
+  {
+    "column": "Credit_History",
+    "action": "standard scaled (mean=0, std=1)"
+  },
+  {
+    "column": "Property_Area",
+    "action": "one-hot encoded into 3 columns"
+  },
+  {
+    "column": "Loan_Status",
+    "action": "one-hot encoded into 2 columns"
+  }
+]

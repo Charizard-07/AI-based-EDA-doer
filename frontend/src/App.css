@@ -1,0 +1,43 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #080c14;
+  color: #e0e0e0;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.app-header {
+  margin-bottom: 32px;
+  padding: 24px 32px;
+  background: #0f1520;
+  border-radius: 16px;
+  border: 1px solid #1e2a3a;
+  border-radius: 16px;
+}
+
+.app-header h1 {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 4px;
+}
+
+.app-header p {
+  color: #6b7a8d;
+  font-size: 0.9rem;
+}
+
+.app-main {
+  width: 100%;
+}
